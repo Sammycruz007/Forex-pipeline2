@@ -1,20 +1,20 @@
 {
   "symbol": "EURUSD=X",
-  "as_of_date": "2026-11-25",
-  "current_price": 1.0962268114089966,
-  "signal": "UP",
-  "up_probability": 0.8658,
-  "dn_probability": 0.1342,
-  "confidence": "HIGH",
+  "as_of_date": "2026-11-27",
+  "current_price": 1.0972130298614502,
+  "signal": "DOWN",
+  "up_probability": 0.4063,
+  "dn_probability": 0.5937,
+  "confidence": "MEDIUM",
   "horizon_days": 2,
   "forecast": {
     "horizon_days": 2,
-    "direction": "UP",
-    "up_prob": 0.8658,
-    "dn_prob": 0.1342
+    "direction": "DOWN",
+    "up_prob": 0.4063,
+    "dn_prob": 0.5937
   },
   "model_used": "XGBoost",
-  "locked_at": "2026-11-27T09:58:56.312726",
-  "valid_from": "2026-11-27",
-  "valid_until": "2026-11-30"
+  "locked_at": "2026-11-29T23:33:19.448880",
+  "valid_from": "2026-11-29",
+  "valid_until": "2026-12-01"
 }
