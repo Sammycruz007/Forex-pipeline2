@@ -14,7 +14,7 @@
     "dn_prob": 0.2958
   },
   "model_used": "XGBoost",
-  "locked_at": "2026-12-06T23:47:01.504594",
-  "valid_from": "2026-12-06",
+  "locked_at": "2026-12-07T10:19:38.917404",
+  "valid_from": "2026-12-07",
   "valid_until": "2026-12-08"
 }
